@@ -1,8 +1,3 @@
-I merged the 4 featured projects into the table, so all your projects now sit in one table with the top 4 first. I also added a **Stack** column so the tech for each project isn't lost, and kept the key selling points in short form (the LFA rollout, the real store). The rest is unchanged, and the "Open to roles" line you removed stays out.
-
-I didn't push this one, so you can paste it yourself without the conflict error. Open the README editor fresh (reload the page first), paste, and commit.
-
-```markdown
 # 👋 Hi, I'm Hassan Sabra
 ### Full-Stack Developer · Web, Mobile & AI · Beirut, Lebanon
 
@@ -79,4 +74,3 @@ Tested a production ERP/POS system across sales, inventory, reporting and user r
 - 🌐 [hassan-sabra.vercel.app](https://hassan-sabra.vercel.app)
 - 📧 hassan.sabra2005@gmail.com
 - 💼 [linkedin.com/in/hassan-sabra](https://www.linkedin.com/in/hassan-sabra)
-```
