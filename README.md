@@ -90,6 +90,7 @@ University team project on a real time-series dataset.
 
 ## 💼 Experience
 **QA Intern — ERP / POS Systems** · WebShortcut, Lebanon · *Jan 2026 – Mar 2026*
+
 Tested a production ERP/POS system across sales, inventory, reporting and user roles; wrote functional test cases and verified fixes before release.
 
 ## 🎓 Education
