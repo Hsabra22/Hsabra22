@@ -1,3 +1,8 @@
+I merged the 4 featured projects into the table, so all your projects now sit in one table with the top 4 first. I also added a **Stack** column so the tech for each project isn't lost, and kept the key selling points in short form (the LFA rollout, the real store). The rest is unchanged, and the "Open to roles" line you removed stays out.
+
+I didn't push this one, so you can paste it yourself without the conflict error. Open the README editor fresh (reload the page first), paste, and commit.
+
+```markdown
 # 👋 Hi, I'm Hassan Sabra
 ### Full-Stack Developer · Web, Mobile & AI · Beirut, Lebanon
 
@@ -7,48 +12,21 @@ I build production web and mobile apps that real people use: a youth football pl
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Hassan%20Sabra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hassan-sabra)
 [![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hassan.sabra2005@gmail.com)
 
-
 ---
 
-## 🔥 Featured Projects
+## 🔥 Projects
 
-### ⚽ Football XP — Lebanese Youth Football Platform
-The performance and fantasy platform for Lebanese youth football, set to roll out **across Lebanon in collaboration with the Lebanese Football Association**.
-- Official referee match stats become player **XP, levels, position rankings, scouting ratings and achievements**, with season prizes
-- Weekly **fantasy game** for fans: 5-player squads, captains, Triple Captain chip, private leagues
-- **Groq AI coach** and performance analysis with weekly usage limits, memberships & payments, full admin panel, installable **PWA**
-- Supabase **row-level security**, JWT sessions and automated security tests (Vitest)
-- **Stack:** Next.js · TypeScript · Supabase/PostgreSQL · Groq AI · Tailwind CSS
-- 🔗 [Live](https://lebanese-football-xp.vercel.app/)
-
-### 💪 TrainiFy — AI Fitness Coaching Platform
-A coaching marketplace with **three roles** (customer, trainer, admin) and 40+ screens.
-- Customers order coaching packages, get **AI-generated multi-week programs**, track progress with check-ins and message their coach
-- Strict JSON-schema AI outputs checked with **Zod**; per-user AI rate limiting enforced atomically in **PostgreSQL**
-- JWT access/refresh tokens in httpOnly cookies, role-based routing, Supabase RLS
-- **Stack:** Next.js · TypeScript · Supabase · Groq AI · TanStack Query · Zod
-- 🔗 [Live](https://trainifygen.vercel.app/) · [Code](https://github.com/Hsabra22/TrainiFy)
-
-### 🛋️ Design Helo — Furniture Store Website
-A **live, fully working website for a real furniture store** on its own domain: catalog, collections and a modern responsive interface.
-- **Stack:** Next.js · TypeScript · Supabase · Tailwind CSS · shadcn/ui
-- 🔗 [designhelo.com](https://www.designhelo.com/)
-
-### 📊 Data Analysis & Machine Learning
-University team project on a real time-series dataset.
-- **Supervised:** Linear Regression, Random Forest and a PyTorch neural network, evaluated with R², MAE and RMSE
-- **Unsupervised:** K-Means and DBSCAN clustering, PCA, silhouette score
-- **Stack:** Python · pandas · NumPy · scikit-learn · PyTorch · matplotlib · seaborn
-- 🔗 [Code](https://github.com/Hsabra22/Data-Analysis-Project)
-
-### More projects
-| Project | What it is | Link |
-| --- | --- | --- |
-| 🏛️ E-Services Platform | Government services portal: entities publish services, citizens order them (Laravel API + Next.js) | — |
-| 🤖 Resumify | AI resume generator with auth, validated forms and cloud storage | [Live](https://resumify-2ddk.vercel.app/) |
-| 📚 E-Library | Library platform with catalog search and borrowing workflows | [Live](https://e-library-eight-plum.vercel.app/) |
-| 🏨 Hotel Management | Room management and reservations for guests and staff | [Live](https://hotel-management-system-indol-pi.vercel.app/) |
-| 📱 React Native | Mobile app work in React Native + TypeScript | [Code](https://github.com/Hsabra22/ReactNative) |
+| Project | What it is | Stack | Link |
+| --- | --- | --- | --- |
+| ⚽ **Football XP** | Performance & fantasy platform for Lebanese youth football, rolling out across Lebanon with the **Lebanese Football Association**. Referee stats become player XP, rankings and achievements; weekly fantasy game, AI coach, admin panel, PWA | Next.js · TypeScript · Supabase · Groq AI | [Live](https://lebanese-football-xp.vercel.app/) |
+| 💪 **TrainiFy** | AI fitness coaching marketplace with 3 roles (customer, trainer, admin): AI-generated programs, check-ins, messaging, payments, rate-limited AI and Supabase RLS | Next.js · TypeScript · Supabase · Groq AI · Zod | [Live](https://trainifygen.vercel.app/) · [Code](https://github.com/Hsabra22/TrainiFy) |
+| 🛋️ **Design Helo** | Live, fully working website for a **real furniture store** on its own domain | Next.js · TypeScript · Supabase · Tailwind | [designhelo.com](https://www.designhelo.com/) |
+| 📊 **Data Analysis & ML** | Team project: regression, Random Forest and a PyTorch neural network; K-Means, DBSCAN and PCA clustering | Python · pandas · scikit-learn · PyTorch | [Code](https://github.com/Hsabra22/Data-Analysis-Project) |
+| 🏛️ **E-Services Platform** | Government services portal: entities publish services, citizens order them | Laravel · Next.js · Supabase | — |
+| 🤖 **Resumify** | AI resume generator with auth, validated forms and cloud storage | Next.js · Supabase · Groq AI | [Live](https://resumify-2ddk.vercel.app/) |
+| 📚 **E-Library** | Library platform with catalog search and borrowing workflows | Next.js · Supabase | [Live](https://e-library-eight-plum.vercel.app/) |
+| 🏨 **Hotel Management** | Room management and reservations for guests and staff | Next.js · Supabase | [Live](https://hotel-management-system-indol-pi.vercel.app/) |
+| 📱 **React Native** | Mobile app work in React Native + TypeScript | React Native · TypeScript | [Code](https://github.com/Hsabra22/ReactNative) |
 
 ---
 
@@ -101,3 +79,4 @@ Tested a production ERP/POS system across sales, inventory, reporting and user r
 - 🌐 [hassan-sabra.vercel.app](https://hassan-sabra.vercel.app)
 - 📧 hassan.sabra2005@gmail.com
 - 💼 [linkedin.com/in/hassan-sabra](https://www.linkedin.com/in/hassan-sabra)
+```
