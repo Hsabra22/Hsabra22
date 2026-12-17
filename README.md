@@ -7,7 +7,6 @@ I build production web and mobile apps that real people use: a youth football pl
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Hassan%20Sabra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hassan-sabra)
 [![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hassan.sabra2005@gmail.com)
 
-📍 Open to roles in Lebanon, UAE, Saudi Arabia, Qatar & remote.
 
 ---
 
